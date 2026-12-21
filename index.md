@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Helix Quiz Privacy Policy
-description: Privacy Policy for Helix - AI Powered Trivia Quiz
+description: Privacy Policy for Helix: AI Trivia & GK Quiz
 ---
 
-# Helix - AI Powered Trivia Quiz Privacy Policy
+# Helix: AI Trivia & GK Quiz Privacy Policy
 
-Welcome to the privacy policy page for Helix - AI Powered Trivia Quiz.
+Welcome to the privacy policy page for Helix: AI Trivia & GK Quiz.
 
 ## Quick Links
 
@@ -15,7 +15,7 @@ Welcome to the privacy policy page for Helix - AI Powered Trivia Quiz.
 
 ## About Helix Quiz
 
-Helix is an AI-powered trivia quiz app that creates personalized learning experiences using advanced AI technology.
+Helix is an AI trivia quiz app: type any topic and it writes a quiz, with a fresh daily quiz and an explanation for every answer. It has no accounts, ads or analytics.
 
 ## Contact Information
 
@@ -24,6 +24,6 @@ Helix is an AI-powered trivia quiz app that creates personalized learning experi
 
 ---
 
-*This page hosts the privacy policy for Helix - AI Powered Trivia Quiz mobile application.*
+*This page hosts the privacy policy for the Helix: AI Trivia & GK Quiz mobile app.*
 
-<!-- Last updated: December 2024 -->
+<!-- Last updated: 21 December 2026 -->
