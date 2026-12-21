@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
-description: Privacy Policy for Helix: AI Trivia & GK Quiz
+description: "Privacy Policy for Helix: AI Trivia & GK Quiz"
 permalink: /privacy-policy/
 ---
 

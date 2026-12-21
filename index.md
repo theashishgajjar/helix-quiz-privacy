@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Helix Quiz Privacy Policy
-description: Privacy Policy for Helix: AI Trivia & GK Quiz
+description: "Privacy Policy for Helix: AI Trivia & GK Quiz"
 ---
 
 # Helix: AI Trivia & GK Quiz Privacy Policy
